@@ -1,0 +1,21 @@
+f1 = open('simple.txt','w')
+d = input('Enter a text to write to the file: ')
+print('Data successfully written to output.txt')
+f2 = f1.write(d)
+f1.close()
+
+f1 = open('simple.txt','r')
+r_f1 = f1.read()
+f1.close()
+
+f1 = open('simple.txt','a')
+e = input('Enter additional text to append: ')
+print('Data successfully appended')
+f3 = f1.write(e)
+f1.close()
+
+f1 = open('simple.txt','r')
+read_f1 = f1.read()
+print('Final content of output.txt')
+print(read_f1)
+f1.close()
